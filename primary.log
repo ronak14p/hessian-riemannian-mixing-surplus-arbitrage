@@ -1,0 +1,286 @@
+== Theorem 1: gauge reduction, dual volume, trace and Bregman laws ==
+PASS [EXACT] gauge element symmetric, sum c = 0 trial 0
+PASS [EXACT] x^T B_sym x = 0 on joint simplex trial 0
+PASS [EXACT] (B_sym x)^(a) in R1 for every population trial 0
+PASS [EXACT] B_sym vanishes on T x T trial 0
+PASS [EXACT] G_h(x) B_sym x = 0 (mixed regularizers) trial 0
+PASS [EXACT] gauge element symmetric, sum c = 0 trial 1
+PASS [EXACT] x^T B_sym x = 0 on joint simplex trial 1
+PASS [EXACT] (B_sym x)^(a) in R1 for every population trial 1
+PASS [EXACT] B_sym vanishes on T x T trial 1
+PASS [EXACT] G_h(x) B_sym x = 0 (mixed regularizers) trial 1
+PASS [EXACT] gauge element symmetric, sum c = 0 trial 2
+PASS [EXACT] x^T B_sym x = 0 on joint simplex trial 2
+PASS [EXACT] (B_sym x)^(a) in R1 for every population trial 2
+PASS [EXACT] B_sym vanishes on T x T trial 2
+PASS [EXACT] G_h(x) B_sym x = 0 (mixed regularizers) trial 2
+PASS [EXACT] gauge element symmetric, sum c = 0 trial 3
+PASS [EXACT] x^T B_sym x = 0 on joint simplex trial 3
+PASS [EXACT] (B_sym x)^(a) in R1 for every population trial 3
+PASS [EXACT] B_sym vanishes on T x T trial 3
+PASS [EXACT] G_h(x) B_sym x = 0 (mixed regularizers) trial 3
+PASS [EXACT] dim(B_BB cap Sym) = NK - K(K-1)/2 - (N-K+1) ns=[2, 2] dim=4
+PASS [EXACT] dim(B_BB cap Sym) = NK - K(K-1)/2 - (N-K+1) ns=[2, 3] dim=5
+PASS [EXACT] dim(B_BB cap Sym) = NK - K(K-1)/2 - (N-K+1) ns=[3, 3] dim=6
+PASS [EXACT] dim(B_BB cap Sym) = NK - K(K-1)/2 - (N-K+1) ns=[2, 2, 3] dim=13
+PASS [EXACT] single population: balanced symmetric part is zero n=4
+PASS [EXACT] div_Omega F_{A+B} = -sum_a dW_mix^(h_a)(A^aa) ['shannon', 'burg', 'tsallis3']
+PASS [EXACT] div_Omega F_{A+B} = -sum_a dW_mix^(h_a)(A^aa) ['shannon', 'burg', 'tsallis3']
+PASS [EXACT] div_Omega F_{A+B} = -sum_a dW_mix^(h_a)(A^aa) ['sepquad', 'quad', 'shannon']
+PASS [EXACT] div_Omega F_{A+B} = -sum_a dW_mix^(h_a)(A^aa) ['sepquad', 'quad', 'shannon']
+PASS [EXACT] div_Omega F_{A+B} = -sum_a dW_mix^(h_a)(A^aa) ['burg', 'shannon', 'sepquad']
+PASS [EXACT] div_Omega F_{A+B} = -sum_a dW_mix^(h_a)(A^aa) ['burg', 'shannon', 'sepquad']
+PASS [EXACT] Shannon dual density det(F^T H F) = prod 1/x_i n=4
+PASS [EXACT] separable surplus = M_tot * dW_mix(A, m_hat) shannon n=2
+PASS [EXACT] separable surplus = M_tot * dW_mix(A, m_hat) shannon n=5
+PASS [EXACT] separable surplus = M_tot * dW_mix(A, m_hat) shannon n=2
+PASS [EXACT] separable surplus = M_tot * dW_mix(A, m_hat) burg n=5
+PASS [EXACT] separable surplus = M_tot * dW_mix(A, m_hat) burg n=3
+PASS [EXACT] separable surplus = M_tot * dW_mix(A, m_hat) burg n=5
+PASS [EXACT] separable surplus = M_tot * dW_mix(A, m_hat) tsallis3 n=3
+PASS [EXACT] separable surplus = M_tot * dW_mix(A, m_hat) tsallis3 n=2
+PASS [EXACT] separable surplus = M_tot * dW_mix(A, m_hat) tsallis3 n=5
+PASS [EXACT] separable surplus = M_tot * dW_mix(A, m_hat) sepquad n=2
+PASS [EXACT] separable surplus = M_tot * dW_mix(A, m_hat) sepquad n=2
+PASS [EXACT] separable surplus = M_tot * dW_mix(A, m_hat) sepquad n=5
+PASS [EXACT] H^-1 - H^-1 11^T H^-1/(1^T H^-1 1) = F(F^T H F)^-1 F^T Burg n=4
+PASS [EXACT] H^-1 - H^-1 11^T H^-1/(1^T H^-1 1) = F(F^T H F)^-1 F^T Burg n=4
+PASS [EXACT] H^-1 - H^-1 11^T H^-1/(1^T H^-1 1) = F(F^T H F)^-1 F^T Burg n=4
+PASS [EXACT] B_0 skew and places p shannon
+PASS [EXACT] A+B_0 places p with each population's welfare W_a(p) kept shannon
+PASS [EXACT] gauge term is a lump-sum inter-population transfer shifts=-1889/558,541/620,14021/5580
+PASS [EXACT] J(p)z = G_h(p) M z at equilibrium shannon
+PASS [EXACT] tr J(p)|_T = -dW_mix^(h)(A,p) shannon
+PASS [EXACT] d/dt sum D_h(p||x) = (x-p)^T A (x-p) shannon
+PASS [EXACT] B_0 skew and places p sepquad
+PASS [EXACT] A+B_0 places p with each population's welfare W_a(p) kept sepquad
+PASS [EXACT] gauge term is a lump-sum inter-population transfer shifts=8751/1144,5207/1716,-36667/3432
+PASS [EXACT] J(p)z = G_h(p) M z at equilibrium sepquad
+PASS [EXACT] tr J(p)|_T = -dW_mix^(h)(A,p) sepquad
+PASS [EXACT] d/dt sum D_h(p||x) = (x-p)^T A (x-p) sepquad
+PASS [EXACT] B_0 skew and places p burg
+PASS [EXACT] A+B_0 places p with each population's welfare W_a(p) kept burg
+PASS [EXACT] gauge term is a lump-sum inter-population transfer shifts=-15431/2640,1547/880,1079/264
+PASS [EXACT] J(p)z = G_h(p) M z at equilibrium burg
+PASS [EXACT] tr J(p)|_T = -dW_mix^(h)(A,p) burg
+PASS [EXACT] d/dt sum D_h(p||x) = (x-p)^T A (x-p) burg
+PASS [EXACT] Bregman derivative by dual numbers, Tsallis q=3 
+PASS [EXACT] pure polymatrix: div_Omega = 0 for every regularizer and balanced B shannon
+PASS [EXACT] pure polymatrix: div_Omega = 0 for every regularizer and balanced B sepquad
+PASS [EXACT] pure polymatrix: div_Omega = 0 for every regularizer and balanced B burg
+PASS [EXACT] bimatrix (2x2): zero dual-volume divergence shannon
+PASS [EXACT] bimatrix (2x2): zero dual-volume divergence tsallis3
+PASS [ADVERSARIAL] non-skew diagonal transfer is not budget balanced 
+PASS [ADVERSARIAL] block-constant symmetric term with sum c != 0 leaks welfare 
+PASS [ADVERSARIAL] non-balanced symmetric transfer changes the divergence 
+PASS [ADVERSARIAL] off equilibrium the mobility derivative does not drop out 
+PASS [ADVERSARIAL] Bregman law fails when p is not an equilibrium 
+PASS [ADVERSARIAL] adding a diagonal-block payoff makes the divergence nonzero 
+== Theorem 2: placement, lift, phase boundary and arbitrage ==
+PASS [EXACT] lift K(Z) is skew shannon
+PASS [EXACT] K(Z) p = 0: zero payoff shift in every population shannon
+PASS [EXACT] F^T K(Z) F = Z (surjective tangent lift) shannon
+PASS [EXACT] tangent trace independent of the lift parameter shannon
+PASS [ADVERSARIAL] lift without the projector P_p moves the equilibrium payoff 
+PASS [EXACT] lift K(Z) is skew sepquad
+PASS [EXACT] K(Z) p = 0: zero payoff shift in every population sepquad
+PASS [EXACT] F^T K(Z) F = Z (surjective tangent lift) sepquad
+PASS [EXACT] tangent trace independent of the lift parameter sepquad
+PASS [ADVERSARIAL] lift without the projector P_p moves the equilibrium payoff 
+PASS [EXACT] lift K(Z) is skew burg
+PASS [EXACT] K(Z) p = 0: zero payoff shift in every population burg
+PASS [EXACT] F^T K(Z) F = Z (surjective tangent lift) burg
+PASS [EXACT] tangent trace independent of the lift parameter burg
+PASS [ADVERSARIAL] lift without the projector P_p moves the equilibrium payoff 
+PASS [NUMERICAL] H(p)-orthonormal frame L^T H L = I (shannon) error 2.22e-16 tol 1e-12
+PASS [NUMERICAL] L L^T = G_h(p) (shannon) error 4.44e-16 tol 1e-12
+PASS [NUMERICAL] Givens rotations equalize the tangent diagonal (shannon) error 6.22e-15 tol 1e-11
+PASS [NUMERICAL] S+Z triangular with diagonal -dW/d (shannon) error 6.15e-15 tol 1e-11
+PASS [NUMERICAL] optimal abscissa equals -dW_mix^(h)/d (shannon) error 0.00e+00 tol 1e-12
+PASS [NUMERICAL] H(p)-orthonormal frame L^T H L = I (sepquad) error 2.78e-16 tol 1e-12
+PASS [NUMERICAL] L L^T = G_h(p) (sepquad) error 8.88e-16 tol 1e-12
+PASS [NUMERICAL] Givens rotations equalize the tangent diagonal (sepquad) error 5.33e-15 tol 1e-11
+PASS [NUMERICAL] S+Z triangular with diagonal -dW/d (sepquad) error 6.21e-15 tol 1e-11
+PASS [NUMERICAL] optimal abscissa equals -dW_mix^(h)/d (sepquad) error 8.88e-16 tol 1e-12
+PASS [EXACT] (2,2) example: dW_1 = -3/16 < 0, dW_2 = 1, total 13/16 
+PASS [EXACT] (2,2) Hurwitz iff |tau|>2 tau=0
+PASS [EXACT] (2,2) Hurwitz iff |tau|>2 tau=2
+PASS [EXACT] (2,2) Hurwitz iff |tau|>2 tau=3
+PASS [EXACT] (2,2) Hurwitz iff |tau|>2 tau=-3
+PASS [EXACT] (2,2) det at tau=0 is -3/16 
+PASS [EXACT] (2,2) optimal double root -13/32 at tau^2 = 361/48 
+PASS [ADVERSARIAL] population-wise balance: frozen 1x1 block 3/16 > 0 is unstable 
+PASS [EXACT] population-wise balanced family satisfies every population's balance 
+PASS [EXACT] population-wise balance acts as block-diagonal skew transfer 
+PASS [EXACT] population-wise balance: Pi_Ta B^ab Pi_Tb = 0 for a != b 
+PASS [EXACT] population-wise balanced family satisfies every population's balance 
+PASS [EXACT] population-wise balance acts as block-diagonal skew transfer 
+PASS [EXACT] population-wise balance: Pi_Ta B^ab Pi_Tb = 0 for a != b 
+PASS [EXACT] population-wise balanced family satisfies every population's balance 
+PASS [EXACT] population-wise balance acts as block-diagonal skew transfer 
+PASS [EXACT] population-wise balance: Pi_Ta B^ab Pi_Tb = 0 for a != b 
+PASS [EXACT] dim population-wise balanced space ns=[2, 2] dim=6
+PASS [EXACT] dim population-wise balanced space ns=[2, 3] dim=9
+PASS [EXACT] dim population-wise balanced space ns=[2, 2, 2] dim=15
+PASS [ADVERSARIAL] cross-population skew transfer is aggregate- but not population-wise balanced 
+PASS [ADVERSARIAL] negative aggregate surplus: every lift has positive trace (shannon) 
+PASS [ADVERSARIAL] negative aggregate surplus: every lift has positive trace (sepquad) 
+PASS [ADVERSARIAL] decoupled game: aggregate surplus 13/16 > 0 but population 1 surplus -3/16 < 0 
+== Theorem 3: regularizer hierarchy and Tsallis phase reversal ==
+PASS [EXACT] class-3 witness: every pairwise surplus <= 0 n=3
+PASS [EXACT] class-3 witness: z^T A z = -2 < 0 n=3
+PASS [EXACT] coupled quadratic regularizer gives dW^(h) = 2 - 2/n > 0 n=3
+PASS [ADVERSARIAL] class-3 witness fails every separable regularizer (25 random mobilities, n=3) 
+PASS [EXACT] class-3 witness: every pairwise surplus <= 0 n=4
+PASS [EXACT] class-3 witness: z^T A z = -2 < 0 n=4
+PASS [EXACT] coupled quadratic regularizer gives dW^(h) = 2 - 2/n > 0 n=4
+PASS [ADVERSARIAL] class-3 witness fails every separable regularizer (25 random mobilities, n=4) 
+PASS [EXACT] class-3 witness: every pairwise surplus <= 0 n=5
+PASS [EXACT] class-3 witness: z^T A z = -2 < 0 n=5
+PASS [EXACT] coupled quadratic regularizer gives dW^(h) = 2 - 2/n > 0 n=5
+PASS [ADVERSARIAL] class-3 witness fails every separable regularizer (25 random mobilities, n=5) 
+PASS [EXACT] class-3 witness: every pairwise surplus <= 0 n=6
+PASS [EXACT] class-3 witness: z^T A z = -2 < 0 n=6
+PASS [EXACT] coupled quadratic regularizer gives dW^(h) = 2 - 2/n > 0 n=6
+PASS [ADVERSARIAL] class-3 witness fails every separable regularizer (25 random mobilities, n=6) 
+PASS [EXACT] class-3 witness: every pairwise surplus <= 0 n=7
+PASS [EXACT] class-3 witness: z^T A z = -2 < 0 n=7
+PASS [EXACT] coupled quadratic regularizer gives dW^(h) = 2 - 2/n > 0 n=7
+PASS [ADVERSARIAL] class-3 witness fails every separable regularizer (25 random mobilities, n=7) 
+PASS [EXACT] class-3 witness: every pairwise surplus <= 0 n=8
+PASS [EXACT] class-3 witness: z^T A z = -2 < 0 n=8
+PASS [EXACT] coupled quadratic regularizer gives dW^(h) = 2 - 2/n > 0 n=8
+PASS [ADVERSARIAL] class-3 witness fails every separable regularizer (25 random mobilities, n=8) 
+PASS [EXACT] scaled witness A12=A21=-10: z^T A z=-20, dW^(h)=40/3 
+PASS [EXACT] explicit Hessian (I+zz^T)^{-1} = I - zz^T/7 
+PASS [EXACT] class-2 witness fails Shannon at uniform p: g=-2/9 
+PASS [EXACT] class-2 witness stabilizable with separable weights (4,4,1) dW=16/9
+PASS [EXACT] separable value equals M_tot * g(m_hat) = 9 * 16/81 
+PASS [EXACT] class 2 minus class 1 witness at random p n=3
+PASS [EXACT] class 2 minus class 1 witness at random p n=3
+PASS [EXACT] class 2 minus class 1 witness at random p n=4
+PASS [EXACT] class 2 minus class 1 witness at random p n=4
+PASS [EXACT] class 2 minus class 1 witness at random p n=5
+PASS [EXACT] class 2 minus class 1 witness at random p n=5
+PASS [EXACT] class 2 minus class 1 witness at random p n=6
+PASS [EXACT] class 2 minus class 1 witness at random p n=6
+PASS [EXACT] class 2 minus class 1 witness at random p n=7
+PASS [EXACT] class 2 minus class 1 witness at random p n=7
+PASS [ADVERSARIAL] n=2: Shannon, separable and general classes coincide (40 random games) 
+PASS [EXACT] Tsallis surplus A+ q=0 value -1/3
+PASS [EXACT] Tsallis surplus A- q=0 value 1/6
+PASS [EXACT] Tsallis surplus A+ q=1 value -1/2
+PASS [EXACT] Tsallis surplus A- q=1 value -1/2
+PASS [EXACT] Tsallis surplus A+ q=2 value 4/3
+PASS [EXACT] Tsallis surplus A- q=2 value -20/3
+PASS [EXACT] Tsallis closed form matches projected mobility q=0
+PASS [EXACT] Tsallis closed form matches projected mobility q=1
+PASS [EXACT] Tsallis closed form matches projected mobility q=3
+PASS [EXACT] Tsallis surplus = t^2 (16t-12)/(1+2t), t=2^(q-2) q=-3
+PASS [EXACT] Tsallis surplus = t^2 (16t-12)/(1+2t), t=2^(q-2) q=-2
+PASS [EXACT] Tsallis surplus = t^2 (16t-12)/(1+2t), t=2^(q-2) q=-1
+PASS [EXACT] Tsallis surplus = t^2 (16t-12)/(1+2t), t=2^(q-2) q=0
+PASS [EXACT] Tsallis surplus = t^2 (16t-12)/(1+2t), t=2^(q-2) q=1
+PASS [EXACT] Tsallis surplus = t^2 (16t-12)/(1+2t), t=2^(q-2) q=2
+PASS [EXACT] Tsallis surplus = t^2 (16t-12)/(1+2t), t=2^(q-2) q=3
+PASS [EXACT] Tsallis surplus = t^2 (16t-12)/(1+2t), t=2^(q-2) q=4
+PASS [EXACT] Tsallis surplus = t^2 (16t-12)/(1+2t), t=2^(q-2) q=5
+PASS [NUMERICAL] A+ surplus vanishes at q* = log2 3 error 0.00e+00 tol 1e-14
+PASS [NUMERICAL] A- surplus vanishes at q* = log2(3/2) error 1.46e-16 tol 1e-14
+PASS [ADVERSARIAL] A+: Tsallis stabilizable exactly for q > log2 3 on grid [-1,3] 
+PASS [ADVERSARIAL] A-: Tsallis stabilizable exactly for q < log2(3/2) on grid [-1,3] 
+PASS [ADVERSARIAL] uniform target: no Tsallis phase reversal is possible 
+PASS [ADVERSARIAL] steepness: phi_q'(0+) finite for q>1, divergent for q<=1 
+== Theorem 4: (2,2) equipartition, Melnikov law, heteroclinic index ==
+PASS [EXACT] mobility x(1-x) is quadratic in xi with leading coefficient -1 
+PASS [EXACT] mobility x(1-x) is quadratic in xi with leading coefficient -1 
+PASS [EXACT] mobility x(1-x) is quadratic in xi with leading coefficient -1 
+PASS [EXACT] mobility x(1-x) is quadratic in xi with leading coefficient -1 
+PASS [EXACT] mobility x(1-x) is quadratic in xi with leading coefficient -1 
+PASS [NUMERICAL] corner cycle well formed, |tau| log rho_het = limit + O(1/tau) sign 1, max tau*error 0.35
+PASS [NUMERICAL] |tau| log rho_het -> -dW/(p1q1p2q2) = -17.333333 (sign 1) error 3.88e-10 tol 1e-03
+PASS [NUMERICAL] corner cycle well formed, |tau| log rho_het = limit + O(1/tau) sign -1, max tau*error 0.35
+PASS [NUMERICAL] |tau| log rho_het -> -dW/(p1q1p2q2) = -17.333333 (sign -1) error 3.88e-10 tol 1e-03
+PASS [EXACT] dW>0: boundary cycle repelling, rho_het < 1 dW=13/16
+PASS [NUMERICAL] corner cycle well formed, |tau| log rho_het = limit + O(1/tau) sign 1, max tau*error 3.47
+PASS [NUMERICAL] |tau| log rho_het -> -dW/(p1q1p2q2) = -30.563187 (sign 1) error 3.47e-06 tol 1e-03
+PASS [NUMERICAL] corner cycle well formed, |tau| log rho_het = limit + O(1/tau) sign -1, max tau*error 6.91
+PASS [NUMERICAL] |tau| log rho_het -> -dW/(p1q1p2q2) = -30.563187 (sign -1) error 3.48e-06 tol 1e-03
+PASS [EXACT] dW>0: boundary cycle repelling, rho_het < 1 dW=89/80
+PASS [NUMERICAL] corner cycle well formed, |tau| log rho_het = limit + O(1/tau) sign 1, max tau*error 70.27
+PASS [NUMERICAL] |tau| log rho_het -> -dW/(p1q1p2q2) = -11.033333 (sign 1) error 6.83e-05 tol 1e-03
+PASS [NUMERICAL] corner cycle well formed, |tau| log rho_het = limit + O(1/tau) sign -1, max tau*error 68.29
+PASS [NUMERICAL] |tau| log rho_het -> -dW/(p1q1p2q2) = -11.033333 (sign -1) error 6.83e-05 tol 1e-03
+PASS [EXACT] dW>0: boundary cycle repelling, rho_het < 1 dW=662/1225
+PASS [EXACT] rho_het = 1 - dW/(tau p1q1p2q2) + O(tau^-2) in exact arithmetic tau^2 residuals 150.100361,150.221003,150.222210,150.222222
+PASS [ADVERSARIAL] dW_tot = 0: |tau| log rho_het -> 0 (no first-order index) 
+PASS [EXACT] tau = +-50: every edge is a monotone connection of the corner cycle 
+PASS [ADVERSARIAL] tau = 1/2: an edge carries a boundary rest point, no heteroclinic cycle 
+PASS [EXACT] tau=50: rho_het < 1 rho=0.705025
+PASS [EXACT] explicit average Lyapunov weights positive at all four corners psi=3.1041,0.3972,1.4412,1.3090
+PASS [ADVERSARIAL] dW<0: chain inequalities for positive weights are infeasible (rho>1) 
+PASS [NUMERICAL] Shannon equipartition p=(0.20,0.65) E=0.05 c=0.047920 T=34.1296 error 5.27e-16 tol 1e-11
+PASS [NUMERICAL] orbit multiplier c(E) in (0,1) c=0.047920
+PASS [NUMERICAL] Shannon equipartition p=(0.20,0.65) E=0.50 c=0.342329 T=45.6138 error 3.11e-15 tol 1e-11
+PASS [NUMERICAL] orbit multiplier c(E) in (0,1) c=0.342329
+PASS [NUMERICAL] Shannon equipartition p=(0.20,0.65) E=2.00 c=0.677110 T=86.5204 error 2.16e-12 tol 1e-11
+PASS [NUMERICAL] orbit multiplier c(E) in (0,1) c=0.677110
+PASS [NUMERICAL] Shannon equipartition p=(0.25,0.50) E=0.05 c=0.048047 T=29.9142 error 4.72e-16 tol 1e-11
+PASS [NUMERICAL] orbit multiplier c(E) in (0,1) c=0.048047
+PASS [NUMERICAL] Shannon equipartition p=(0.25,0.50) E=0.50 c=0.348377 T=38.4499 error 1.78e-14 tol 1e-11
+PASS [NUMERICAL] orbit multiplier c(E) in (0,1) c=0.348377
+PASS [NUMERICAL] Shannon equipartition p=(0.25,0.50) E=2.00 c=0.686367 T=69.5704 error 2.10e-13 tol 1e-11
+PASS [NUMERICAL] orbit multiplier c(E) in (0,1) c=0.686367
+PASS [NUMERICAL] Shannon equipartition p=(0.70,0.40) E=0.05 c=0.048086 T=28.8013 error 5.83e-16 tol 1e-11
+PASS [NUMERICAL] orbit multiplier c(E) in (0,1) c=0.048086
+PASS [NUMERICAL] Shannon equipartition p=(0.70,0.40) E=0.50 c=0.350301 T=36.5712 error 1.43e-14 tol 1e-11
+PASS [NUMERICAL] orbit multiplier c(E) in (0,1) c=0.350301
+PASS [NUMERICAL] Shannon equipartition p=(0.70,0.40) E=2.00 c=0.688949 T=65.2811 error 3.32e-12 tol 1e-11
+PASS [NUMERICAL] orbit multiplier c(E) in (0,1) c=0.688949
+PASS [NUMERICAL] Melnikov dH = -eps T c dW_tot (E=0.3 eps=1e-03, cross blocks on) error 1.29e-02 tol 3e-02
+PASS [NUMERICAL] Melnikov dH = -eps T c dW_tot (E=0.3 eps=5e-04, cross blocks on) error 6.49e-03 tol 1e-02
+PASS [NUMERICAL] Melnikov dH = -eps T c dW_tot (E=1.0 eps=1e-03, cross blocks on) error 1.15e-02 tol 3e-02
+PASS [NUMERICAL] Melnikov dH = -eps T c dW_tot (E=1.0 eps=5e-04, cross blocks on) error 5.76e-03 tol 1e-02
+PASS [NUMERICAL] semi-global: six starts on {H=1.5} converge to p at tau=20 (t=80) error 5.55e-17 tol 1e-12
+== Theorem 5: averaged Lyapunov function and non-Shannon breaking ==
+PASS [EXACT] homological equation Q + L0 W = -dW H2 
+PASS [EXACT] homological equation Q + L0 W = -dW H2 
+PASS [EXACT] homological equation Q + L0 W = -dW H2 
+PASS [EXACT] homological equation Q + L0 W = -dW H2 
+PASS [EXACT] homological equation Q + L0 W = -dW H2 
+PASS [EXACT] homological equation Q + L0 W = -dW H2 
+PASS [EXACT] energy derivative independent of gain shannon
+PASS [EXACT] energy derivative independent of gain burg
+PASS [EXACT] mu_q'' constant (exact equipartition at every amplitude) q=1
+PASS [EXACT] mu_q'' constant (exact equipartition at every amplitude) q=2
+PASS [EXACT] mu_q'' constant (exact equipartition at every amplitude) q=3
+PASS [ADVERSARIAL] q=0: mu_q'' non-constant, equipartition coefficient not identically zero 
+PASS [ADVERSARIAL] q=-1: mu_q'' non-constant, equipartition coefficient not identically zero 
+PASS [ADVERSARIAL] q=4: mu_q'' non-constant, equipartition coefficient not identically zero 
+PASS [ADVERSARIAL] q=5: mu_q'' non-constant, equipartition coefficient not identically zero 
+PASS [EXACT] Burg mobility and its second derivative in closed form x=1/19
+PASS [EXACT] Burg mobility and its second derivative in closed form x=2/19
+PASS [EXACT] Burg mobility and its second derivative in closed form x=3/19
+PASS [EXACT] Burg mobility and its second derivative in closed form x=4/19
+PASS [EXACT] Burg mobility and its second derivative in closed form x=5/19
+PASS [EXACT] Burg mobility and its second derivative in closed form x=6/19
+PASS [EXACT] Burg mobility and its second derivative in closed form x=7/19
+PASS [EXACT] Burg mobility and its second derivative in closed form x=8/19
+PASS [EXACT] Burg mobility and its second derivative in closed form x=9/19
+PASS [EXACT] Burg mu'' strictly decreasing on (0,1/2] (20 rational nodes) 
+PASS [EXACT] Burg kappa(1/4,1/2) = 109/125 
+PASS [EXACT] Burg mobilities a = 9/160, b = 1/8 
+PASS [ADVERSARIAL] Burg with p1 = 1-p2: kappa = 0 (reflection symmetry) 
+PASS [ADVERSARIAL] q=-1: mu'' not monotone on (0,1/2), so kappa vanishes for some p1 != p2, 1-p2 
+PASS [NUMERICAL] Burg Delta(E)/E^2 -> kappa = 109/125 (Richardson 0.87200) error 4.21e-06 tol 2e-03
+PASS [ADVERSARIAL] Burg breaks equipartition: Delta(0.001)/E^2 = 0.8704 
+PASS [NUMERICAL] Burg with p2 = 1-p1: no O(E^2) defect error 1.39e-11 tol 2e-03
+PASS [NUMERICAL] Euclidean q=2 exact equipartition error 1.32e-16 tol 1e-13
+PASS [NUMERICAL] Tsallis q=3 exact equipartition error 2.12e-15 tol 1e-13
+PASS [EXACT] Burg example: aggregate surplus 1/16 > 0, lambda = -19/32 
+PASS [NUMERICAL] Burg Melnikov negative for small amplitudes (contraction) M/T=-1.04e-03,-1.91e-03,-9.77e-04
+PASS [ADVERSARIAL] Burg Melnikov reverses sign at finite amplitude (M/T=8.83e-04 at E=0.16) 
+PASS [NUMERICAL] Burg tau=1000 return map: energy decreases from E=0.12 dH=-7.79e-05,-7.81e-05,-7.83e-05
+PASS [NUMERICAL] Burg tau=1000 return map: energy increases from E=0.16 dH=7.19e-05,7.22e-05,7.26e-05
+PASS [ADVERSARIAL] Shannon with the same split (surplus 1/16, lambda -19/32): Melnikov negative at all E 
+SUMMARY EXACT 189 ADVERSARIAL 37 NUMERICAL 54 TOTAL 280

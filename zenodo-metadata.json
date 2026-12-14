@@ -1,0 +1,13 @@
+{
+  "metadata": {
+    "title": "Hessian-Riemannian Mixing Surplus and Inter-Population Gyroscopic Arbitrage: Exact Thresholds for Budget-Balanced Multi-Agent Learning",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "description": "<p>For continuous-time follow-the-regularized-leader dynamics with arbitrary strictly convex regularizers on products of simplices, we characterize aggregate budget-balanced linear transfers as skew-symmetric matrices plus an inert lump-sum gauge. We show that the dual-volume divergence equals minus a mobility-weighted mixing surplus, and that a target is exponentially stabilizable exactly when the aggregate surplus is positive. Cross-population transfers can stabilize populations with negative own surplus, and population-wise balance forbids this arbitrage. We give a strict three-tier regularizer hierarchy with Tsallis phase reversals. For two populations with two strategies we prove an exact variance equipartition with a first-return law, a heteroclinic stability index and semi-global basins. Under the Burg barrier equipartition breaks and an unstable cycle bounds the basin. This builds on Patel (2026), doi:10.5281/zenodo.25201110.</p><p>The manuscript is licensed under CC BY 4.0. Verification code and data are licensed under MIT.</p>",
+    "creators": [{"name": "Patel, Ronak", "affiliation": "Avon Labs"}],
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": ["evolutionary game theory", "follow the regularized leader", "Hessian-Riemannian dynamics", "budget balance", "polymatrix games", "gyroscopic stabilization"],
+    "language": "eng"
+  }
+}

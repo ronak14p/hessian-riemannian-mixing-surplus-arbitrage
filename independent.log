@@ -1,0 +1,169 @@
+== Independent Check: Theorem 1 (Gauge, Dual-Volume Divergence, Bimatrix Impossibility) ==
+PASS [EXACT] monomial-basis dim(Sym_0) ns=[3] (dim=0)
+PASS [EXACT] monomial-basis dim(Sym_0) ns=[2, 2] (dim=4)
+PASS [EXACT] monomial-basis dim(Sym_0) ns=[2, 3] (dim=5)
+PASS [EXACT] monomial-basis dim(Sym_0) ns=[3, 3] (dim=6)
+PASS [EXACT] monomial-basis dim(Sym_0) ns=[2, 2, 2] (dim=11)
+PASS [EXACT] monomial-basis dim(Sym_0) ns=[2, 2, 3] (dim=13)
+PASS [EXACT] monomial-basis dim(Sym_0) ns=[2, 2, 2, 2] (dim=21)
+PASS [EXACT] mobility chart==ambient Shannon n=2
+PASS [EXACT] Bareiss det(H_tilde) == prod(1/x_i) n=2
+PASS [EXACT] mobility chart==ambient Shannon n=3
+PASS [EXACT] Bareiss det(H_tilde) == prod(1/x_i) n=3
+PASS [EXACT] mobility chart==ambient Shannon n=4
+PASS [EXACT] Bareiss det(H_tilde) == prod(1/x_i) n=4
+PASS [EXACT] mobility chart==ambient Shannon n=5
+PASS [EXACT] Bareiss det(H_tilde) == prod(1/x_i) n=5
+PASS [EXACT] mobility chart==ambient Shannon n=6
+PASS [EXACT] Bareiss det(H_tilde) == prod(1/x_i) n=6
+PASS [EXACT] 4-pop Sym_0 gauge satisfies x^T B_sym x = 0
+PASS [EXACT] 4-pop mixed-regularizer field invariant under Sym_0 gauge
+PASS [EXACT] 4-pop mixed-regularizer dual-AD div_{Omega_h} == -dW_mix^(h) (div=-585/2176)
+PASS [EXACT] 4-pop pure polymatrix div_{Omega_h} == 0 under mixed regularizers + B_sk + B_sym
+PASS [ADVERSARIAL] unbalanced symmetric transfer breaks pure-polymatrix zero divergence (div=4492315/586432)
+PASS [ADVERSARIAL] sum r_a = 1 leaks exact welfare 2*sum(r_a) = 2
+== Independent Check: Theorem 2 & Prop 1 (3-Pop Arbitrage, Lift, LDL^T Commutator & Prop 1) ==
+PASS [EXACT] 3-pop exact rational H(p)-orthonormal frame L^T H L = I_4 (Shannon+Burg+Shannon)
+PASS [EXACT] 3-pop exact rational L L^T == G_h(p)
+PASS [EXACT] 3-pop B0 places pop 1 and preserves W_1(p)
+PASS [EXACT] 3-pop B0 places pop 2 and preserves W_2(p)
+PASS [EXACT] 3-pop B0 places pop 3 and preserves W_3(p)
+PASS [EXACT] 3-pop arbitrage aggregate surplus == +4 (trace -4) despite 2 negative-surplus pops
+PASS [EXACT] 3-pop lifted K(Z) is skew
+PASS [EXACT] 3-pop lifted K(Z) satisfies K(Z) p = 0
+PASS [EXACT] 3-pop lifted L^T K(Z) L == Z
+PASS [EXACT] 3-pop lifted full linearization equals S_4 + Z_rot
+PASS [EXACT] 3-pop arbitrage charpoly trace coeff == +4
+PASS [EXACT] 3-pop arbitrage (2 negative-surplus pops rescued by 1) certified Hurwitz via exact Routh-Hurwitz (tr_blocks=(-502/245,-478/245))
+PASS [EXACT] exact commutator Q K0 - K0 Q == -2 R in 4D (3-pop frame)
+PASS [EXACT] exact LDL^T commutator Lyapunov certificate P > 0 and PN + N^T P < -P in 4D
+PASS [ADVERSARIAL] S_eq fails ESS (-S_eq not PD) yet stabilized by budget-balanced cross-pop lift
+PASS [ADVERSARIAL] lift without P_p destroys equilibrium via nonzero Burg L2^T H2 p2 (pop1_shift=(1/5,-1/5))
+PASS [EXACT] monomial-basis dim(pop-wise balanced) ns=[2, 2] (dim=6)
+PASS [EXACT] monomial-basis dim(pop-wise balanced) ns=[2, 3] (dim=9)
+PASS [EXACT] monomial-basis dim(pop-wise balanced) ns=[3, 2] (dim=9)
+PASS [EXACT] monomial-basis dim(pop-wise balanced) ns=[2, 2, 2] (dim=15)
+PASS [ADVERSARIAL] (2,2) minimal example NOT Hurwitz at tau=0
+PASS [ADVERSARIAL] (2,2) minimal example NOT Hurwitz at tau=2
+PASS [EXACT] (2,2) minimal example Hurwitz at tau=3
+PASS [EXACT] (2,2) minimal example Hurwitz at tau=-3
+== Independent Check: Theorem 3 (Strict 3-Tier Hierarchy & Tsallis Phase Reversals) ==
+PASS [EXACT] Class-3 witness coupled Hessian H=I-zz^T/7 strictly PD via LDL^T n=3
+PASS [EXACT] Class-3 witness surplus == 2 - 2/n n=3 (val=4/3)
+PASS [ADVERSARIAL] Class-3 witness has max sigma_ij <= 0 (fails all separable h) n=3
+PASS [EXACT] Class-3 witness coupled Hessian H=I-zz^T/7 strictly PD via LDL^T n=4
+PASS [EXACT] Class-3 witness surplus == 2 - 2/n n=4 (val=3/2)
+PASS [ADVERSARIAL] Class-3 witness has max sigma_ij <= 0 (fails all separable h) n=4
+PASS [EXACT] Class-3 witness coupled Hessian H=I-zz^T/7 strictly PD via LDL^T n=5
+PASS [EXACT] Class-3 witness surplus == 2 - 2/n n=5 (val=8/5)
+PASS [ADVERSARIAL] Class-3 witness has max sigma_ij <= 0 (fails all separable h) n=5
+PASS [EXACT] Class-3 witness coupled Hessian H=I-zz^T/7 strictly PD via LDL^T n=6
+PASS [EXACT] Class-3 witness surplus == 2 - 2/n n=6 (val=5/3)
+PASS [ADVERSARIAL] Class-3 witness has max sigma_ij <= 0 (fails all separable h) n=6
+PASS [EXACT] Class-3 witness coupled Hessian H=I-zz^T/7 strictly PD via LDL^T n=7
+PASS [EXACT] Class-3 witness surplus == 2 - 2/n n=7 (val=12/7)
+PASS [ADVERSARIAL] Class-3 witness has max sigma_ij <= 0 (fails all separable h) n=7
+PASS [EXACT] Class-3 witness coupled Hessian H=I-zz^T/7 strictly PD via LDL^T n=8
+PASS [EXACT] Class-3 witness surplus == 2 - 2/n n=8 (val=7/4)
+PASS [ADVERSARIAL] Class-3 witness has max sigma_ij <= 0 (fails all separable h) n=8
+PASS [EXACT] Class-3 witness coupled Hessian H=I-zz^T/7 strictly PD via LDL^T n=9
+PASS [EXACT] Class-3 witness surplus == 2 - 2/n n=9 (val=16/9)
+PASS [ADVERSARIAL] Class-3 witness has max sigma_ij <= 0 (fails all separable h) n=9
+PASS [EXACT] Tsallis A+ closed form q=-4
+PASS [EXACT] Tsallis A- closed form q=-4
+PASS [EXACT] Tsallis A+ closed form q=-3
+PASS [EXACT] Tsallis A- closed form q=-3
+PASS [EXACT] Tsallis A+ closed form q=-2
+PASS [EXACT] Tsallis A- closed form q=-2
+PASS [EXACT] Tsallis A+ closed form q=-1
+PASS [EXACT] Tsallis A- closed form q=-1
+PASS [EXACT] Tsallis A+ closed form q=0
+PASS [EXACT] Tsallis A- closed form q=0
+PASS [EXACT] Tsallis A+ closed form q=1
+PASS [EXACT] Tsallis A- closed form q=1
+PASS [EXACT] Tsallis A+ closed form q=2
+PASS [EXACT] Tsallis A- closed form q=2
+PASS [EXACT] Tsallis A+ closed form q=3
+PASS [EXACT] Tsallis A- closed form q=3
+PASS [EXACT] Tsallis A+ closed form q=4
+PASS [EXACT] Tsallis A- closed form q=4
+PASS [EXACT] Tsallis A+ closed form q=5
+PASS [EXACT] Tsallis A- closed form q=5
+PASS [EXACT] Tsallis A+ closed form q=6
+PASS [EXACT] Tsallis A- closed form q=6
+PASS [ADVERSARIAL] A+ fails Shannon (-1/2) yet passes Euclidean (+4/3)
+PASS [ADVERSARIAL] A- fails Shannon (-1/2) yet passes Burg (+1/6)
+PASS [ADVERSARIAL] uniform target: no Tsallis phase reversal across q in {0,1,2,3}
+== Independent Check: Theorem 4 (Exact Laurent Heteroclinic Index & Symplectic Equipartition) ==
+PASS [EXACT] exact Laurent leading rho_het(infty) == 1 case 0
+PASS [EXACT] exact Laurent d/d(1/tau) log rho_het == -dW/(ab) case 0 (slope=-52/3)
+PASS [EXACT] exact Laurent tau < 0 symmetry case 0
+PASS [EXACT] exact Laurent leading rho_het(infty) == 1 case 1
+PASS [EXACT] exact Laurent d/d(1/tau) log rho_het == -dW/(ab) case 1 (slope=-1583/168)
+PASS [EXACT] exact Laurent tau < 0 symmetry case 1
+PASS [EXACT] exact Laurent leading rho_het(infty) == 1 case 2
+PASS [EXACT] exact Laurent d/d(1/tau) log rho_het == -dW/(ab) case 2 (slope=569/15)
+PASS [EXACT] exact Laurent tau < 0 symmetry case 2
+PASS [EXACT] exact Laurent leading rho_het(infty) == 1 case 3
+PASS [EXACT] exact Laurent d/d(1/tau) log rho_het == -dW/(ab) case 3 (slope=-15/8)
+PASS [EXACT] exact Laurent tau < 0 symmetry case 3
+PASS [ADVERSARIAL] negative aggregate surplus gives strictly positive Laurent slope (attracting boundary cycle)
+PASS [NUMERICAL] GL4 symplectic energy conservation Shannon p=(0.09,0.77) E=0.15 (max_dE=5.02e-15)
+PASS [NUMERICAL] GL4 Shannon equipartition c1==c2 p=(0.09,0.77) E=0.15 (err=1.69e-15)
+PASS [NUMERICAL] GL4 Shannon zero means & cov p=(0.09,0.77) E=0.15 (cov=2.70e-17)
+PASS [NUMERICAL] GL4 symplectic energy conservation Shannon p=(0.09,0.77) E=1.2 (max_dE=1.15e-14)
+PASS [NUMERICAL] GL4 Shannon equipartition c1==c2 p=(0.09,0.77) E=1.2 (err=7.11e-15)
+PASS [NUMERICAL] GL4 Shannon zero means & cov p=(0.09,0.77) E=1.2 (cov=-1.44e-17)
+PASS [NUMERICAL] GL4 symplectic energy conservation Shannon p=(0.17,0.43) E=0.6 (max_dE=6.55e-15)
+PASS [NUMERICAL] GL4 Shannon equipartition c1==c2 p=(0.17,0.43) E=0.6 (err=3.16e-15)
+PASS [NUMERICAL] GL4 Shannon zero means & cov p=(0.17,0.43) E=0.6 (cov=-5.00e-17)
+PASS [NUMERICAL] GL4 symplectic energy conservation Shannon p=(0.12,0.85) E=2.0 (max_dE=3.15e-14)
+PASS [NUMERICAL] GL4 Shannon equipartition c1==c2 p=(0.12,0.85) E=2.0 (err=6.99e-15)
+PASS [NUMERICAL] GL4 Shannon zero means & cov p=(0.12,0.85) E=2.0 (cov=-7.15e-17)
+PASS [NUMERICAL] direct centered finite-eps Melnikov first-return matches -T*c*dW_tot (cross blocks cancel) (rel_err=3.23e-08)
+== Independent Check: Theorem 5 (Homological Identity, Jet2 mu_q'', Burg Limit Cycle) ==
+PASS [EXACT] exact homological identity Q + grad(U).J0 z == -dW*H2 case 0
+PASS [EXACT] exact homological identity Q + grad(U).J0 z == -dW*H2 case 1
+PASS [EXACT] exact homological identity Q + grad(U).J0 z == -dW*H2 case 2
+PASS [EXACT] Jet2 mu_1''(1/7) == -2
+PASS [EXACT] Jet2 mu_1''(1/4) == -2
+PASS [EXACT] Jet2 mu_1''(2/5) == -2
+PASS [EXACT] Jet2 mu_1''(1/2) == -2
+PASS [EXACT] Jet2 mu_2''(1/7) == 0
+PASS [EXACT] Jet2 mu_2''(1/4) == 0
+PASS [EXACT] Jet2 mu_2''(2/5) == 0
+PASS [EXACT] Jet2 mu_2''(1/2) == 0
+PASS [EXACT] Jet2 mu_3''(1/7) == 0
+PASS [EXACT] Jet2 mu_3''(1/4) == 0
+PASS [EXACT] Jet2 mu_3''(2/5) == 0
+PASS [EXACT] Jet2 mu_3''(1/2) == 0
+PASS [EXACT] Jet2 Burg mu_0''(1/20) matches 3u^-2 - 2u^-3 + 1
+PASS [EXACT] Jet2 Burg mu_0''(1/10) matches 3u^-2 - 2u^-3 + 1
+PASS [EXACT] Jet2 Burg mu_0''(3/20) matches 3u^-2 - 2u^-3 + 1
+PASS [EXACT] Jet2 Burg mu_0''(1/5) matches 3u^-2 - 2u^-3 + 1
+PASS [EXACT] Jet2 Burg mu_0''(1/4) matches 3u^-2 - 2u^-3 + 1
+PASS [EXACT] Jet2 Burg mu_0''(3/10) matches 3u^-2 - 2u^-3 + 1
+PASS [EXACT] Jet2 Burg mu_0''(7/20) matches 3u^-2 - 2u^-3 + 1
+PASS [EXACT] Jet2 Burg mu_0''(2/5) matches 3u^-2 - 2u^-3 + 1
+PASS [EXACT] Jet2 Burg mu_0''(9/20) matches 3u^-2 - 2u^-3 + 1
+PASS [EXACT] Jet2 Burg kappa(1/4, 1/2) == 109/125
+PASS [ADVERSARIAL] q=-1 Jet2 mu_{-1}'' non-monotone on (0,1/2), forcing off-diagonal zeros of kappa (vals=(0.709, 1.128, 0.647))
+PASS [ADVERSARIAL] q=4 breaks equipartition (non-constant mu_4'')
+PASS [NUMERICAL] GL4 exact equipartition for euclid (err=6.59e-17)
+PASS [NUMERICAL] GL4 exact equipartition for tsallis3 (err=4.86e-17)
+PASS [NUMERICAL] GL4 Burg chi(E)/E^2 Richardson -> 109/125 (est=0.8719958)
+PASS [NUMERICAL] GL4 Burg Melnikov reverses sign between E=0.08 and E=0.16 (M(0.08)=-1.4882e-01, M(0.16)=7.1673e-02)
+PASS [NUMERICAL] independent Burg tau=1000 first-return brackets repelling cycle in (0.12, 0.16) (dH(0.12)=-7.789e-05, dH(0.16)=7.190e-05)
+PASS [ADVERSARIAL] Shannon same-split Melnikov stays strictly negative at E=0.08 (M=-1.4293e-01)
+PASS [ADVERSARIAL] Shannon same-split Melnikov stays strictly negative at E=0.5 (M=-8.3719e-01)
+PASS [ADVERSARIAL] Shannon same-split Melnikov stays strictly negative at E=1.5 (M=-2.2962e+00)
+PASS [ADVERSARIAL] Burg reflection-symmetric p2 = 1-p1 restores exact equipartition (err=1.36e-15)
+PASS [ADVERSARIAL] n=2 tier collapse check sig=2
+PASS [ADVERSARIAL] n=2 tier collapse check sig=-4
+PASS [ADVERSARIAL] n=2 tier collapse check sig=0
+PASS [ADVERSARIAL] n=2 tier collapse check sig=-4
+PASS [ADVERSARIAL] n=2 tier collapse check sig=0
+PASS [ADVERSARIAL] negative aggregate surplus fails Routh-Hurwitz at tau=0
+PASS [ADVERSARIAL] negative aggregate surplus fails Routh-Hurwitz at tau=10
+PASS [ADVERSARIAL] negative aggregate surplus fails Routh-Hurwitz at tau=-100
+SUMMARY EXACT 114 ADVERSARIAL 31 NUMERICAL 18 TOTAL 163
